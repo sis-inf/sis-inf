@@ -16,7 +16,7 @@
 Nuestra comunidad en cifras: el software libre que construimos juntos, docentes y estudiantes.
 
 <!-- auto:cifras -->
-<p align="center"><img src="https://img.shields.io/badge/Proyectos-6-blue" alt="Proyectos: 6"> <img src="https://img.shields.io/badge/Estrellas-16-blue" alt="Estrellas: 16"> <img src="https://img.shields.io/badge/Forks-461-blue" alt="Forks: 461"> <img src="https://img.shields.io/badge/Colaboradores-114-blue" alt="Colaboradores: 114"> <img src="https://img.shields.io/badge/Aportes-4179-blue" alt="Aportes: 4179"></p>
+<p align="center"><img src="https://img.shields.io/badge/Proyectos-6-blue" alt="Proyectos: 6"> <img src="https://img.shields.io/badge/Estrellas-16-blue" alt="Estrellas: 16"> <img src="https://img.shields.io/badge/Forks-465-blue" alt="Forks: 465"> <img src="https://img.shields.io/badge/Colaboradores-114-blue" alt="Colaboradores: 114"> <img src="https://img.shields.io/badge/Aportes-4192-blue" alt="Aportes: 4192"></p>
 <!-- /auto:cifras -->
 <!-- /seccion:cifras -->
 
@@ -53,12 +53,12 @@ La lista de proyectos se actualiza automáticamente.
 <!-- auto:proyectos -->
 | Proyecto | Descripción | Lenguaje | Licencia | ⭐ | 🍴 | Actualizado (AAAA-MM-DD) |
 | -------- | -------- | -------- | -------- | -------- | -------- | -------- |
+| [ChuspaPulse](https://github.com/sis-inf/ChuspaPulse) | Monitor de infraestructura ligero | C++ | MIT | 4 | 94 | 2026-12-10 |
+| [ChuspaCalc](https://github.com/sis-inf/ChuspaCalc) | Suite de herramientas para ingeniería | Python | MIT | 5 | 104 | 2026-12-10 |
 | [ChuspaSocial](https://github.com/sis-inf/ChuspaSocial) | Plugin de Moodle que integra funcionalidades de red social (muros, perfiles, etc.) y un marketplace para la compra, venta y subasta de libros. | PHP | GPL-3.0 | 2 | 62 | 2026-12-09 |
-| [ChuspaDB](https://github.com/sis-inf/ChuspaDB) | Gestor de base de datos | Java | MIT | 3 | 83 | 2026-12-09 |
-| [ChuspaCalc](https://github.com/sis-inf/ChuspaCalc) | Suite de herramientas para ingeniería | Python | MIT | 5 | 104 | 2026-12-09 |
-| [ChuspaPulse](https://github.com/sis-inf/ChuspaPulse) | Monitor de infraestructura ligero | C++ | MIT | 4 | 94 | 2026-12-09 |
-| [ChuspaOlimpiada](https://github.com/sis-inf/ChuspaOlimpiada) | Gestión de Inscripciones para Olimpiada Científica de la FNI | — | MIT | 0 | 33 | 2026-12-09 |
-| [ChuspaNumeric](https://github.com/sis-inf/ChuspaNumeric) | Librería de métodos numéricos | JavaScript | MIT | 2 | 85 | 2026-12-09 |
+| [ChuspaDB](https://github.com/sis-inf/ChuspaDB) | Gestor de base de datos | Java | MIT | 3 | 84 | 2026-12-09 |
+| [ChuspaOlimpiada](https://github.com/sis-inf/ChuspaOlimpiada) | Gestión de Inscripciones para Olimpiada Científica de la FNI | — | MIT | 0 | 34 | 2026-12-09 |
+| [ChuspaNumeric](https://github.com/sis-inf/ChuspaNumeric) | Librería de métodos numéricos | JavaScript | MIT | 2 | 87 | 2026-12-09 |
 <!-- /auto:proyectos -->
 <!-- /seccion:proyectos -->
 
@@ -97,7 +97,7 @@ Agradecemos a los docentes y estudiantes que contribuyen en nuestros proyectos. 
     <td align="center"><a href="https://github.com/yasminkadiaz-wq"><img src="https://github.com/yasminkadiaz-wq.png?size=80" width="60" alt="yasminkadiaz-wq"></a><br>yasminkadiaz-wq<br>72</td>
   </tr>
   <tr>
-    <td align="center"><a href="https://github.com/Crackgol"><img src="https://github.com/Crackgol.png?size=80" width="60" alt="Crackgol"></a><br>Crackgol<br>67</td>
+    <td align="center"><a href="https://github.com/Crackgol"><img src="https://github.com/Crackgol.png?size=80" width="60" alt="Crackgol"></a><br>Crackgol<br>69</td>
     <td align="center"><a href="https://github.com/Jairo-D-Medrano"><img src="https://github.com/Jairo-D-Medrano.png?size=80" width="60" alt="Jairo-D-Medrano"></a><br>Jairo-D-Medrano<br>66</td>
     <td align="center"><a href="https://github.com/dependabot"><img src="https://github.com/dependabot.png?size=80" width="60" alt="dependabot"></a><br>dependabot<br>65</td>
     <td align="center"><a href="https://github.com/Howbiie"><img src="https://github.com/Howbiie.png?size=80" width="60" alt="Howbiie"></a><br>Howbiie<br>64</td>
@@ -106,12 +106,12 @@ Agradecemos a los docentes y estudiantes que contribuyen en nuestros proyectos. 
   <tr>
     <td align="center"><a href="https://github.com/AldoStevenVictorPlaza"><img src="https://github.com/AldoStevenVictorPlaza.png?size=80" width="60" alt="AldoStevenVictorPlaza"></a><br>AldoStevenVictorPlaza<br>62</td>
     <td align="center"><a href="https://github.com/senju325"><img src="https://github.com/senju325.png?size=80" width="60" alt="senju325"></a><br>senju325<br>62</td>
+    <td align="center"><a href="https://github.com/denpimen08-debug"><img src="https://github.com/denpimen08-debug.png?size=80" width="60" alt="denpimen08-debug"></a><br>denpimen08-debug<br>61</td>
     <td align="center"><a href="https://github.com/Joel-Nieto"><img src="https://github.com/Joel-Nieto.png?size=80" width="60" alt="Joel-Nieto"></a><br>Joel-Nieto<br>61</td>
     <td align="center"><a href="https://github.com/pabloalonzo-cloud"><img src="https://github.com/pabloalonzo-cloud.png?size=80" width="60" alt="pabloalonzo-cloud"></a><br>pabloalonzo-cloud<br>61</td>
-    <td align="center"><a href="https://github.com/CzruAyna"><img src="https://github.com/CzruAyna.png?size=80" width="60" alt="CzruAyna"></a><br>CzruAyna<br>60</td>
   </tr>
   <tr>
-    <td align="center"><a href="https://github.com/denpimen08-debug"><img src="https://github.com/denpimen08-debug.png?size=80" width="60" alt="denpimen08-debug"></a><br>denpimen08-debug<br>60</td>
+    <td align="center"><a href="https://github.com/CzruAyna"><img src="https://github.com/CzruAyna.png?size=80" width="60" alt="CzruAyna"></a><br>CzruAyna<br>60</td>
     <td align="center"><a href="https://github.com/eafp-pixel"><img src="https://github.com/eafp-pixel.png?size=80" width="60" alt="eafp-pixel"></a><br>eafp-pixel<br>60</td>
     <td align="center"><a href="https://github.com/mrocabado-dev"><img src="https://github.com/mrocabado-dev.png?size=80" width="60" alt="mrocabado-dev"></a><br>mrocabado-dev<br>60</td>
     <td align="center"><a href="https://github.com/UlisesCor29"><img src="https://github.com/UlisesCor29.png?size=80" width="60" alt="UlisesCor29"></a><br>UlisesCor29<br>60</td>
@@ -129,17 +129,17 @@ Agradecemos a los docentes y estudiantes que contribuyen en nuestros proyectos. 
 | 3 | [aaraonmh24](https://github.com/aaraonmh24) | 75 | 0 | 75 |
 | 4 | [villca06carlos24-a11y](https://github.com/villca06carlos24-a11y) | 73 | 0 | 73 |
 | 5 | [yasminkadiaz-wq](https://github.com/yasminkadiaz-wq) | 72 | 0 | 72 |
-| 6 | [Crackgol](https://github.com/Crackgol) | 67 | 0 | 67 |
+| 6 | [Crackgol](https://github.com/Crackgol) | 69 | 0 | 69 |
 | 7 | [Jairo-D-Medrano](https://github.com/Jairo-D-Medrano) | 66 | 0 | 66 |
 | 8 | [dependabot](https://github.com/dependabot) | 65 | 0 | 65 |
 | 9 | [Howbiie](https://github.com/Howbiie) | 64 | 0 | 64 |
 | 10 | [condoriamith11-cmd](https://github.com/condoriamith11-cmd) | 63 | 0 | 63 |
 | 11 | [AldoStevenVictorPlaza](https://github.com/AldoStevenVictorPlaza) | 62 | 0 | 62 |
 | 12 | [senju325](https://github.com/senju325) | 62 | 0 | 62 |
-| 13 | [Joel-Nieto](https://github.com/Joel-Nieto) | 61 | 0 | 61 |
-| 14 | [pabloalonzo-cloud](https://github.com/pabloalonzo-cloud) | 61 | 0 | 61 |
-| 15 | [CzruAyna](https://github.com/CzruAyna) | 60 | 0 | 60 |
-| 16 | [denpimen08-debug](https://github.com/denpimen08-debug) | 60 | 0 | 60 |
+| 13 | [denpimen08-debug](https://github.com/denpimen08-debug) | 61 | 0 | 61 |
+| 14 | [Joel-Nieto](https://github.com/Joel-Nieto) | 61 | 0 | 61 |
+| 15 | [pabloalonzo-cloud](https://github.com/pabloalonzo-cloud) | 61 | 0 | 61 |
+| 16 | [CzruAyna](https://github.com/CzruAyna) | 60 | 0 | 60 |
 | 17 | [eafp-pixel](https://github.com/eafp-pixel) | 60 | 0 | 60 |
 | 18 | [mrocabado-dev](https://github.com/mrocabado-dev) | 60 | 0 | 60 |
 | 19 | [UlisesCor29](https://github.com/UlisesCor29) | 60 | 0 | 60 |
@@ -147,14 +147,14 @@ Agradecemos a los docentes y estudiantes que contribuyen en nuestros proyectos. 
 | 21 | [daniel-grover-ignacio-riveros](https://github.com/daniel-grover-ignacio-riveros) | 56 | 0 | 56 |
 | 22 | [TheLanorRR](https://github.com/TheLanorRR) | 55 | 0 | 55 |
 | 23 | [gonzalesstifalejandro-alt](https://github.com/gonzalesstifalejandro-alt) | 54 | 0 | 54 |
-| 24 | [siacarahelen-sketch](https://github.com/siacarahelen-sketch) | 54 | 0 | 54 |
-| 25 | [lilianBerriosf](https://github.com/lilianBerriosf) | 53 | 0 | 53 |
-| 26 | [picapollo105-byte](https://github.com/picapollo105-byte) | 53 | 0 | 53 |
-| 27 | [leonardodiaz-bot](https://github.com/leonardodiaz-bot) | 52 | 0 | 52 |
-| 28 | [111000111-707](https://github.com/111000111-707) | 51 | 0 | 51 |
-| 29 | [dennis-choque](https://github.com/dennis-choque) | 51 | 0 | 51 |
-| 30 | [ItsJuniorYS](https://github.com/ItsJuniorYS) | 51 | 0 | 51 |
-| 31 | [Shadogshow](https://github.com/Shadogshow) | 51 | 0 | 51 |
+| 24 | [Shadogshow](https://github.com/Shadogshow) | 54 | 0 | 54 |
+| 25 | [siacarahelen-sketch](https://github.com/siacarahelen-sketch) | 54 | 0 | 54 |
+| 26 | [lilianBerriosf](https://github.com/lilianBerriosf) | 53 | 0 | 53 |
+| 27 | [picapollo105-byte](https://github.com/picapollo105-byte) | 53 | 0 | 53 |
+| 28 | [leonardodiaz-bot](https://github.com/leonardodiaz-bot) | 52 | 0 | 52 |
+| 29 | [111000111-707](https://github.com/111000111-707) | 51 | 0 | 51 |
+| 30 | [dennis-choque](https://github.com/dennis-choque) | 51 | 0 | 51 |
+| 31 | [ItsJuniorYS](https://github.com/ItsJuniorYS) | 51 | 0 | 51 |
 | 32 | [Alex-Calle-P](https://github.com/Alex-Calle-P) | 50 | 0 | 50 |
 | 33 | [baltazar-rodrigo](https://github.com/baltazar-rodrigo) | 50 | 0 | 50 |
 | 34 | [deviamamani](https://github.com/deviamamani) | 50 | 0 | 50 |
@@ -173,29 +173,29 @@ Agradecemos a los docentes y estudiantes que contribuyen en nuestros proyectos. 
 | 47 | [Marushan-code](https://github.com/Marushan-code) | 44 | 0 | 44 |
 | 48 | [NandoTheDreamer](https://github.com/NandoTheDreamer) | 42 | 0 | 42 |
 | 49 | [unknowangxl](https://github.com/unknowangxl) | 42 | 0 | 42 |
-| 50 | [edsonhuanaco-commits](https://github.com/edsonhuanaco-commits) | 40 | 0 | 40 |
-| 51 | [magalylucas-beep](https://github.com/magalylucas-beep) | 40 | 0 | 40 |
+| 50 | [magalylucas-beep](https://github.com/magalylucas-beep) | 41 | 0 | 41 |
+| 51 | [edsonhuanaco-commits](https://github.com/edsonhuanaco-commits) | 40 | 0 | 40 |
 | 52 | [maiandream](https://github.com/maiandream) | 40 | 0 | 40 |
 | 53 | [MariaPS0023](https://github.com/MariaPS0023) | 40 | 0 | 40 |
 | 54 | [naydelinacho](https://github.com/naydelinacho) | 40 | 0 | 40 |
 | 55 | [Atoxny](https://github.com/Atoxny) | 37 | 0 | 37 |
 | 56 | [claudiaatanacio-cloud](https://github.com/claudiaatanacio-cloud) | 37 | 0 | 37 |
-| 57 | [CCMGCCMG](https://github.com/CCMGCCMG) | 36 | 0 | 36 |
-| 58 | [Jhosmar-ventura-lima](https://github.com/Jhosmar-ventura-lima) | 36 | 0 | 36 |
-| 59 | [saulhuanca-tech](https://github.com/saulhuanca-tech) | 36 | 0 | 36 |
-| 60 | [jhaf7712](https://github.com/jhaf7712) | 35 | 0 | 35 |
-| 61 | [KevinMoreira2324](https://github.com/KevinMoreira2324) | 35 | 0 | 35 |
-| 62 | [ValeriaRuthMitaVargas](https://github.com/ValeriaRuthMitaVargas) | 35 | 0 | 35 |
-| 63 | [axelclaros](https://github.com/axelclaros) | 34 | 0 | 34 |
+| 57 | [saulhuanca-tech](https://github.com/saulhuanca-tech) | 37 | 0 | 37 |
+| 58 | [axelclaros](https://github.com/axelclaros) | 36 | 0 | 36 |
+| 59 | [CCMGCCMG](https://github.com/CCMGCCMG) | 36 | 0 | 36 |
+| 60 | [Jhosmar-ventura-lima](https://github.com/Jhosmar-ventura-lima) | 36 | 0 | 36 |
+| 61 | [jhaf7712](https://github.com/jhaf7712) | 35 | 0 | 35 |
+| 62 | [KevinMoreira2324](https://github.com/KevinMoreira2324) | 35 | 0 | 35 |
+| 63 | [ValeriaRuthMitaVargas](https://github.com/ValeriaRuthMitaVargas) | 35 | 0 | 35 |
 | 64 | [CoraniLimber](https://github.com/CoraniLimber) | 34 | 0 | 34 |
 | 65 | [edwinbarreto-cmd](https://github.com/edwinbarreto-cmd) | 34 | 0 | 34 |
 | 66 | [JuanPinaya](https://github.com/JuanPinaya) | 34 | 0 | 34 |
 | 67 | [DennisL505](https://github.com/DennisL505) | 33 | 0 | 33 |
 | 68 | [jhas-ct](https://github.com/jhas-ct) | 31 | 0 | 31 |
 | 69 | [melanyw777](https://github.com/melanyw777) | 31 | 0 | 31 |
-| 70 | [danielamejia-101](https://github.com/danielamejia-101) | 29 | 0 | 29 |
-| 71 | [jhojajjbp](https://github.com/jhojajjbp) | 29 | 0 | 29 |
-| 72 | [herreracalizayaherlan-ops](https://github.com/herreracalizayaherlan-ops) | 28 | 0 | 28 |
+| 70 | [herreracalizayaherlan-ops](https://github.com/herreracalizayaherlan-ops) | 30 | 0 | 30 |
+| 71 | [jhojajjbp](https://github.com/jhojajjbp) | 30 | 0 | 30 |
+| 72 | [danielamejia-101](https://github.com/danielamejia-101) | 29 | 0 | 29 |
 | 73 | [jalexnina](https://github.com/jalexnina) | 28 | 0 | 28 |
 | 74 | [jhonatancalderon-hash](https://github.com/jhonatancalderon-hash) | 28 | 0 | 28 |
 | 75 | [angelymiranda-ctrl](https://github.com/angelymiranda-ctrl) | 27 | 0 | 27 |
