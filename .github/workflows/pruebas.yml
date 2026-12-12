@@ -49,6 +49,6 @@ jobs:
           EXIT_CODE=0
           echo "## Resultados de Pytest" >> "$GITHUB_STEP_SUMMARY"
           echo '```text' >> "$GITHUB_STEP_SUMMARY"
-          pytest -v --tb=short | tee -a "(GITHUB_STEP_SUMMARY" || EXIT_CODE=)?
+          pytest -v --tb=short | tee -a "$GITHUB_STEP_SUMMARY" || EXIT_CODE=?
           echo '```' >> "$GITHUB_STEP_SUMMARY"
           exit "$EXIT_CODE"
