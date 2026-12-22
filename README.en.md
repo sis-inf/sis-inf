@@ -16,7 +16,7 @@
 Our community in numbers: the free software we build together, faculty and students.
 
 <!-- auto:cifras -->
-<p align="center"><img src="https://img.shields.io/badge/Projects-6-blue" alt="Projects: 6"> <img src="https://img.shields.io/badge/Stars-17-blue" alt="Stars: 17"> <img src="https://img.shields.io/badge/Forks-476-blue" alt="Forks: 476"> <img src="https://img.shields.io/badge/Contributors-115-blue" alt="Contributors: 115"> <img src="https://img.shields.io/badge/Contributions-4375-blue" alt="Contributions: 4375"></p>
+<p align="center"><img src="https://img.shields.io/badge/Projects-6-blue" alt="Projects: 6"> <img src="https://img.shields.io/badge/Stars-17-blue" alt="Stars: 17"> <img src="https://img.shields.io/badge/Forks-476-blue" alt="Forks: 476"> <img src="https://img.shields.io/badge/Contributors-115-blue" alt="Contributors: 115"> <img src="https://img.shields.io/badge/Contributions-4391-blue" alt="Contributions: 4391"></p>
 <!-- /auto:cifras -->
 <!-- /seccion:cifras -->
 
@@ -53,11 +53,11 @@ The list below updates itself automatically.
 <!-- auto:proyectos -->
 | Project | Description | Language | License | ⭐ | 🍴 | Updated (YYYY-MM-DD) |
 | -------- | -------- | -------- | -------- | -------- | -------- | -------- |
+| [ChuspaNumeric](https://github.com/sis-inf/ChuspaNumeric) | Librería de métodos numéricos | JavaScript | MIT | 2 | 87 | 2026-12-22 |
+| [ChuspaDB](https://github.com/sis-inf/ChuspaDB) | Gestor de base de datos | Java | MIT | 4 | 85 | 2026-12-22 |
+| [ChuspaPulse](https://github.com/sis-inf/ChuspaPulse) | Monitor de infraestructura ligero | C++ | MIT | 4 | 95 | 2026-12-21 |
 | [ChuspaSocial](https://github.com/sis-inf/ChuspaSocial) | Plugin de Moodle que integra funcionalidades de red social (muros, perfiles, etc.) y un marketplace para la compra, venta y subasta de libros. | PHP | GPL-3.0 | 2 | 67 | 2026-12-21 |
 | [ChuspaCalc](https://github.com/sis-inf/ChuspaCalc) | Suite de herramientas para ingeniería | Python | MIT | 5 | 107 | 2026-12-21 |
-| [ChuspaDB](https://github.com/sis-inf/ChuspaDB) | Gestor de base de datos | Java | MIT | 4 | 85 | 2026-12-20 |
-| [ChuspaNumeric](https://github.com/sis-inf/ChuspaNumeric) | Librería de métodos numéricos | JavaScript | MIT | 2 | 87 | 2026-12-20 |
-| [ChuspaPulse](https://github.com/sis-inf/ChuspaPulse) | Monitor de infraestructura ligero | C++ | MIT | 4 | 95 | 2026-12-20 |
 | [ChuspaOlimpiada](https://github.com/sis-inf/ChuspaOlimpiada) | Gestión de Inscripciones para Olimpiada Científica de la FNI | — | MIT | 0 | 35 | 2026-12-19 |
 <!-- /auto:proyectos -->
 <!-- /seccion:proyectos -->
@@ -91,10 +91,10 @@ Thank you to the faculty and students who contribute to our projects. The list b
 <table>
   <tr>
     <td align="center"><a href="https://github.com/erwinsaul"><img src="https://github.com/erwinsaul.png?size=80" width="60" alt="erwinsaul"></a><br>erwinsaul<br>108</td>
-    <td align="center"><a href="https://github.com/villca06carlos24-a11y"><img src="https://github.com/villca06carlos24-a11y.png?size=80" width="60" alt="villca06carlos24-a11y"></a><br>villca06carlos24-a11y<br>79</td>
+    <td align="center"><a href="https://github.com/villca06carlos24-a11y"><img src="https://github.com/villca06carlos24-a11y.png?size=80" width="60" alt="villca06carlos24-a11y"></a><br>villca06carlos24-a11y<br>81</td>
+    <td align="center"><a href="https://github.com/aaraonmh24"><img src="https://github.com/aaraonmh24.png?size=80" width="60" alt="aaraonmh24"></a><br>aaraonmh24<br>79</td>
     <td align="center"><a href="https://github.com/PXNDX-coder"><img src="https://github.com/PXNDX-coder.png?size=80" width="60" alt="PXNDX-coder"></a><br>PXNDX-coder<br>78</td>
     <td align="center"><a href="https://github.com/yasminkadiaz-wq"><img src="https://github.com/yasminkadiaz-wq.png?size=80" width="60" alt="yasminkadiaz-wq"></a><br>yasminkadiaz-wq<br>77</td>
-    <td align="center"><a href="https://github.com/aaraonmh24"><img src="https://github.com/aaraonmh24.png?size=80" width="60" alt="aaraonmh24"></a><br>aaraonmh24<br>76</td>
   </tr>
   <tr>
     <td align="center"><a href="https://github.com/Crackgol"><img src="https://github.com/Crackgol.png?size=80" width="60" alt="Crackgol"></a><br>Crackgol<br>76</td>
@@ -112,10 +112,10 @@ Thank you to the faculty and students who contribute to our projects. The list b
   </tr>
   <tr>
     <td align="center"><a href="https://github.com/Joel-Nieto"><img src="https://github.com/Joel-Nieto.png?size=80" width="60" alt="Joel-Nieto"></a><br>Joel-Nieto<br>61</td>
+    <td align="center"><a href="https://github.com/mrocabado-dev"><img src="https://github.com/mrocabado-dev.png?size=80" width="60" alt="mrocabado-dev"></a><br>mrocabado-dev<br>61</td>
     <td align="center"><a href="https://github.com/UlisesCor29"><img src="https://github.com/UlisesCor29.png?size=80" width="60" alt="UlisesCor29"></a><br>UlisesCor29<br>61</td>
     <td align="center"><a href="https://github.com/CzruAyna"><img src="https://github.com/CzruAyna.png?size=80" width="60" alt="CzruAyna"></a><br>CzruAyna<br>60</td>
     <td align="center"><a href="https://github.com/eafp-pixel"><img src="https://github.com/eafp-pixel.png?size=80" width="60" alt="eafp-pixel"></a><br>eafp-pixel<br>60</td>
-    <td align="center"><a href="https://github.com/mrocabado-dev"><img src="https://github.com/mrocabado-dev.png?size=80" width="60" alt="mrocabado-dev"></a><br>mrocabado-dev<br>60</td>
   </tr>
 </table>
 
@@ -125,10 +125,10 @@ Thank you to the faculty and students who contribute to our projects. The list b
 | # | Contributor | Accepted PRs | Direct commits | Total contributions |
 |---|---|---|---|---|
 | 1 | [erwinsaul](https://github.com/erwinsaul) | 107 | 1 | 108 |
-| 2 | [villca06carlos24-a11y](https://github.com/villca06carlos24-a11y) | 79 | 0 | 79 |
-| 3 | [PXNDX-coder](https://github.com/PXNDX-coder) | 78 | 0 | 78 |
-| 4 | [yasminkadiaz-wq](https://github.com/yasminkadiaz-wq) | 77 | 0 | 77 |
-| 5 | [aaraonmh24](https://github.com/aaraonmh24) | 76 | 0 | 76 |
+| 2 | [villca06carlos24-a11y](https://github.com/villca06carlos24-a11y) | 81 | 0 | 81 |
+| 3 | [aaraonmh24](https://github.com/aaraonmh24) | 79 | 0 | 79 |
+| 4 | [PXNDX-coder](https://github.com/PXNDX-coder) | 78 | 0 | 78 |
+| 5 | [yasminkadiaz-wq](https://github.com/yasminkadiaz-wq) | 77 | 0 | 77 |
 | 6 | [Crackgol](https://github.com/Crackgol) | 76 | 0 | 76 |
 | 7 | [Jairo-D-Medrano](https://github.com/Jairo-D-Medrano) | 75 | 0 | 75 |
 | 8 | [condoriamith11-cmd](https://github.com/condoriamith11-cmd) | 70 | 0 | 70 |
@@ -140,10 +140,10 @@ Thank you to the faculty and students who contribute to our projects. The list b
 | 14 | [AldoStevenVictorPlaza](https://github.com/AldoStevenVictorPlaza) | 62 | 0 | 62 |
 | 15 | [senju325](https://github.com/senju325) | 62 | 0 | 62 |
 | 16 | [Joel-Nieto](https://github.com/Joel-Nieto) | 61 | 0 | 61 |
-| 17 | [UlisesCor29](https://github.com/UlisesCor29) | 61 | 0 | 61 |
-| 18 | [CzruAyna](https://github.com/CzruAyna) | 60 | 0 | 60 |
-| 19 | [eafp-pixel](https://github.com/eafp-pixel) | 60 | 0 | 60 |
-| 20 | [mrocabado-dev](https://github.com/mrocabado-dev) | 60 | 0 | 60 |
+| 17 | [mrocabado-dev](https://github.com/mrocabado-dev) | 61 | 0 | 61 |
+| 18 | [UlisesCor29](https://github.com/UlisesCor29) | 61 | 0 | 61 |
+| 19 | [CzruAyna](https://github.com/CzruAyna) | 60 | 0 | 60 |
+| 20 | [eafp-pixel](https://github.com/eafp-pixel) | 60 | 0 | 60 |
 | 21 | [leonardodiaz-bot](https://github.com/leonardodiaz-bot) | 58 | 0 | 58 |
 | 22 | [Promayki](https://github.com/Promayki) | 57 | 0 | 57 |
 | 23 | [daniel-grover-ignacio-riveros](https://github.com/daniel-grover-ignacio-riveros) | 56 | 0 | 56 |
@@ -151,12 +151,12 @@ Thank you to the faculty and students who contribute to our projects. The list b
 | 25 | [TheLanorRR](https://github.com/TheLanorRR) | 55 | 0 | 55 |
 | 26 | [gonzalesstifalejandro-alt](https://github.com/gonzalesstifalejandro-alt) | 54 | 0 | 54 |
 | 27 | [lilianBerriosf](https://github.com/lilianBerriosf) | 53 | 0 | 53 |
-| 28 | [picapollo105-byte](https://github.com/picapollo105-byte) | 53 | 0 | 53 |
-| 29 | [ItsJuniorYS](https://github.com/ItsJuniorYS) | 52 | 0 | 52 |
-| 30 | [RumoRybak](https://github.com/RumoRybak) | 52 | 0 | 52 |
-| 31 | [111000111-707](https://github.com/111000111-707) | 51 | 0 | 51 |
-| 32 | [dennis-choque](https://github.com/dennis-choque) | 51 | 0 | 51 |
-| 33 | [magalylucas-beep](https://github.com/magalylucas-beep) | 51 | 0 | 51 |
+| 28 | [magalylucas-beep](https://github.com/magalylucas-beep) | 53 | 0 | 53 |
+| 29 | [picapollo105-byte](https://github.com/picapollo105-byte) | 53 | 0 | 53 |
+| 30 | [ItsJuniorYS](https://github.com/ItsJuniorYS) | 52 | 0 | 52 |
+| 31 | [RumoRybak](https://github.com/RumoRybak) | 52 | 0 | 52 |
+| 32 | [111000111-707](https://github.com/111000111-707) | 51 | 0 | 51 |
+| 33 | [dennis-choque](https://github.com/dennis-choque) | 51 | 0 | 51 |
 | 34 | [Alex-Calle-P](https://github.com/Alex-Calle-P) | 50 | 0 | 50 |
 | 35 | [baltazar-rodrigo](https://github.com/baltazar-rodrigo) | 50 | 0 | 50 |
 | 36 | [deviamamani](https://github.com/deviamamani) | 50 | 0 | 50 |
@@ -197,16 +197,16 @@ Thank you to the faculty and students who contribute to our projects. The list b
 | 71 | [FernandoMF17](https://github.com/FernandoMF17) | 32 | 0 | 32 |
 | 72 | [herreracalizayaherlan-ops](https://github.com/herreracalizayaherlan-ops) | 32 | 0 | 32 |
 | 73 | [melanyw777](https://github.com/melanyw777) | 31 | 0 | 31 |
-| 74 | [jalexnina](https://github.com/jalexnina) | 30 | 0 | 30 |
-| 75 | [danielamejia-101](https://github.com/danielamejia-101) | 29 | 0 | 29 |
-| 76 | [jhonatancalderon-hash](https://github.com/jhonatancalderon-hash) | 28 | 0 | 28 |
-| 77 | [stephaniemc1333-oss](https://github.com/stephaniemc1333-oss) | 28 | 0 | 28 |
-| 78 | [angelymiranda-ctrl](https://github.com/angelymiranda-ctrl) | 27 | 0 | 27 |
-| 79 | [NadaDeNadax](https://github.com/NadaDeNadax) | 27 | 0 | 27 |
-| 80 | [artax-gif](https://github.com/artax-gif) | 26 | 0 | 26 |
-| 81 | [soraydayucra-ai](https://github.com/soraydayucra-ai) | 26 | 0 | 26 |
-| 82 | [deeviX-41](https://github.com/deeviX-41) | 25 | 0 | 25 |
-| 83 | [haroldyerkomarzezenteno-lgtm](https://github.com/haroldyerkomarzezenteno-lgtm) | 25 | 0 | 25 |
+| 74 | [stephaniemc1333-oss](https://github.com/stephaniemc1333-oss) | 31 | 0 | 31 |
+| 75 | [jalexnina](https://github.com/jalexnina) | 30 | 0 | 30 |
+| 76 | [danielamejia-101](https://github.com/danielamejia-101) | 29 | 0 | 29 |
+| 77 | [NadaDeNadax](https://github.com/NadaDeNadax) | 29 | 0 | 29 |
+| 78 | [haroldyerkomarzezenteno-lgtm](https://github.com/haroldyerkomarzezenteno-lgtm) | 28 | 0 | 28 |
+| 79 | [jhonatancalderon-hash](https://github.com/jhonatancalderon-hash) | 28 | 0 | 28 |
+| 80 | [angelymiranda-ctrl](https://github.com/angelymiranda-ctrl) | 27 | 0 | 27 |
+| 81 | [artax-gif](https://github.com/artax-gif) | 26 | 0 | 26 |
+| 82 | [soraydayucra-ai](https://github.com/soraydayucra-ai) | 26 | 0 | 26 |
+| 83 | [deeviX-41](https://github.com/deeviX-41) | 25 | 0 | 25 |
 | 84 | [Ka-rri](https://github.com/Ka-rri) | 25 | 0 | 25 |
 | 85 | [CR-cry](https://github.com/CR-cry) | 24 | 0 | 24 |
 | 86 | [misaelquisbert-a11y](https://github.com/misaelquisbert-a11y) | 24 | 0 | 24 |
@@ -253,9 +253,8 @@ Each accepted PR and each direct commit to main counts as 1 contribution.
 We welcome contributions from students, faculty, and anyone interested in improving our open-source projects. Start by exploring issues labeled [good first issue](https://github.com/sis-inf/sis-inf/labels/good%20first%20issue). Before contributing, please read our [Contributing Guide](https://github.com/sis-inf/sis-inf/blob/main/CONTRIBUTING.md) to learn how to participate.
 
 <!-- auto:primeras-issues -->
-There are **4** open first issues for new contributors:
+There are **3** open first issues for new contributors:
 
-- [style(tests): agregar cabecera GPL en message_newfollower_test.php](https://github.com/sis-inf/ChuspaSocial/issues/1601) in `sis-inf/ChuspaSocial`
 - [style(tests): agregar cabecera GPL en follow_service_test.php](https://github.com/sis-inf/ChuspaSocial/issues/1598) in `sis-inf/ChuspaSocial`
 - [style(tests): corregir URL de @license en listing_service_test.php](https://github.com/sis-inf/ChuspaSocial/issues/1597) in `sis-inf/ChuspaSocial`
 - [style(form): agregar cabecera GPL en listing_form.php](https://github.com/sis-inf/ChuspaSocial/issues/1596) in `sis-inf/ChuspaSocial`
