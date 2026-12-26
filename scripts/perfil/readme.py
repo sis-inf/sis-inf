@@ -21,13 +21,13 @@ def reemplazar_bloque(texto: str, nombre: str, contenido: str) -> tuple[str, boo
     Devuelve ``(texto_nuevo, True)`` si se reemplazó el bloque. Si falta
     alguno de los marcadores, devuelve ``(texto, False)`` sin cambios.
     """
-    inicio = MARCADOR_INICIO.format(nombre=nombre)
-    fin = MARCADOR_FIN.format(nombre=nombre)
-
+    nombre_escapado = re.escape(nombre)
     patron = re.compile(
-        "(" + re.escape(inicio) + ")" + r".*?" + "(" + re.escape(fin) + ")",
+        rf"(<!--\s*auto:{nombre_escapado}\s*-->).*?"
+        rf"(<!--\s*/auto:{nombre_escapado}\s*-->)",
         re.DOTALL,
     )
+
     if not patron.search(texto):
         return texto, False
 
