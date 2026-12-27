@@ -131,7 +131,18 @@ def _prs_fusionados(
             break
         cursor = info.get("endCursor")
     return prs
-
+def _autor_commit_directo(nodo: dict | None) -> str | None:
+    """Devuelve el login de un commit directo válido o None si se descarta."""
+    if not nodo:
+        return None
+    if (nodo.get("associatedPullRequests") or {}).get("totalCount") or 0:
+        return None
+    if ((nodo.get("parents") or {}).get("totalCount") or 0) > 1:
+        return None
+    cuenta = (nodo.get("author") or {}).get("user")
+    if not cuenta or not cuenta.get("login"):
+        return None
+    return cuenta["login"]
 
 def _commits_directos(
     cliente: Any, repo: str, owner: str, name: str
@@ -152,18 +163,11 @@ def _commits_directos(
             break
 
         for nodo in historial.get("nodes") or []:
-            if not nodo:
-                continue
-            if (nodo.get("associatedPullRequests") or {}).get("totalCount") or 0:
-                continue
-            if ((nodo.get("parents") or {}).get("totalCount") or 0) > 1:
-                continue
-            cuenta = (nodo.get("author") or {}).get("user")
-            if not cuenta or not cuenta.get("login"):
-                continue
-            commits.append(
-                {"repo": repo, "autor": cuenta["login"], "sha": nodo.get("oid", "")}
-            )
+            autor = _autor_commit_directo(nodo)
+            if autor is not None:
+                commits.append(
+                    {"repo": repo, "autor": autor, "sha": nodo.get("oid", "")}
+                )
 
         info = historial.get("pageInfo") or {}
         if not info.get("hasNextPage"):
