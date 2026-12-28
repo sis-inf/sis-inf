@@ -16,7 +16,7 @@
 Our community in numbers: the free software we build together, faculty and students.
 
 <!-- auto:cifras -->
-<p align="center"><img src="https://img.shields.io/badge/Projects-6-blue" alt="Projects: 6"> <img src="https://img.shields.io/badge/Stars-17-blue" alt="Stars: 17"> <img src="https://img.shields.io/badge/Forks-482-blue" alt="Forks: 482"> <img src="https://img.shields.io/badge/Contributors-117-blue" alt="Contributors: 117"> <img src="https://img.shields.io/badge/Contributions-4466-blue" alt="Contributions: 4466"></p>
+<p align="center"><img src="https://img.shields.io/badge/Projects-6-blue" alt="Projects: 6"> <img src="https://img.shields.io/badge/Stars-17-blue" alt="Stars: 17"> <img src="https://img.shields.io/badge/Forks-483-blue" alt="Forks: 483"> <img src="https://img.shields.io/badge/Contributors-117-blue" alt="Contributors: 117"> <img src="https://img.shields.io/badge/Contributions-4466-blue" alt="Contributions: 4466"></p>
 <!-- /auto:cifras -->
 <!-- /seccion:cifras -->
 
@@ -57,7 +57,7 @@ The list below updates itself automatically.
 | [ChuspaSocial](https://github.com/sis-inf/ChuspaSocial) | Plugin de Moodle que integra funcionalidades de red social (muros, perfiles, etc.) y un marketplace para la compra, venta y subasta de libros. | PHP | GPL-3.0 | 2 | 66 | 2026-12-27 |
 | [ChuspaDB](https://github.com/sis-inf/ChuspaDB) | Gestor de base de datos | Java | MIT | 4 | 86 | 2026-12-27 |
 | [ChuspaCalc](https://github.com/sis-inf/ChuspaCalc) | Suite de herramientas para ingeniería | Python | MIT | 5 | 108 | 2026-12-27 |
-| [ChuspaPulse](https://github.com/sis-inf/ChuspaPulse) | Monitor de infraestructura ligero | C++ | MIT | 4 | 95 | 2026-12-27 |
+| [ChuspaPulse](https://github.com/sis-inf/ChuspaPulse) | Monitor de infraestructura ligero | C++ | MIT | 4 | 96 | 2026-12-27 |
 | [ChuspaNumeric](https://github.com/sis-inf/ChuspaNumeric) | Librería de métodos numéricos | JavaScript | MIT | 2 | 89 | 2026-12-25 |
 <!-- /auto:proyectos -->
 <!-- /seccion:proyectos -->
