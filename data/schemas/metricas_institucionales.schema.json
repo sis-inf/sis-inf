@@ -1,0 +1,167 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/sis-inf/sis-inf/blob/dev/data/schemas/metricas_institucionales.schema.json",
+  "title": "Métricas institucionales de sis-inf",
+  "description": "Esquema para snapshots históricos de métricas institucionales, lenguajes y repositorios.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "fecha",
+    "cifras",
+    "lenguajes"
+  ],
+  "properties": {
+    "fecha": {
+      "type": "string",
+      "format": "date",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+      "description": "Fecha del snapshot en formato AAAA-MM-DD."
+    },
+    "cifras": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "proyectos",
+        "estrellas",
+        "forks",
+        "colaboradores",
+        "aportes"
+      ],
+      "properties": {
+        "proyectos": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "estrellas": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "forks": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "colaboradores": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "aportes": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    },
+    "lenguajes": {
+      "type": "object",
+      "description": "Porcentajes de distribución de lenguajes. La suma debe ser aproximadamente 100.",
+      "minProperties": 1,
+      "additionalProperties": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 100
+      }
+    },
+    "repositorios": {
+      "type": "array",
+      "description": "Detalle opcional de los repositorios institucionales.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "nombre",
+          "url",
+          "lenguaje",
+          "estrellas",
+          "forks"
+        ],
+        "properties": {
+          "nombre": {
+            "type": "string",
+            "minLength": 1
+          },
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "lenguaje": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "estrellas": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "forks": {
+            "type": "integer",
+            "minimum": 0
+          }
+        }
+      }
+    }
+  },
+  "examples": [
+    {
+      "fecha": "2026-12-05",
+      "cifras": {
+        "proyectos": 6,
+        "estrellas": 16,
+        "forks": 406,
+        "colaboradores": 108,
+        "aportes": 3129
+      },
+      "lenguajes": {
+        "JavaScript": 24.8,
+        "Python": 23.6,
+        "PHP": 18.4,
+        "C++": 16.0,
+        "Java": 14.8,
+        "Otros": 2.4
+      },
+      "repositorios": [
+        {
+          "nombre": "ChuspaDB",
+          "url": "https://github.com/sis-inf/ChuspaDB",
+          "lenguaje": "Java",
+          "estrellas": 4,
+          "forks": 73
+        },
+        {
+          "nombre": "ChuspaNumeric",
+          "url": "https://github.com/sis-inf/ChuspaNumeric",
+          "lenguaje": "JavaScript",
+          "estrellas": 2,
+          "forks": 72
+        },
+        {
+          "nombre": "ChuspaPulse",
+          "url": "https://github.com/sis-inf/ChuspaPulse",
+          "lenguaje": "C++",
+          "estrellas": 4,
+          "forks": 86
+        },
+        {
+          "nombre": "ChuspaSocial",
+          "url": "https://github.com/sis-inf/ChuspaSocial",
+          "lenguaje": "PHP",
+          "estrellas": 2,
+          "forks": 60
+        },
+        {
+          "nombre": "ChuspaCalc",
+          "url": "https://github.com/sis-inf/ChuspaCalc",
+          "lenguaje": "Python",
+          "estrellas": 4,
+          "forks": 91
+        },
+        {
+          "nombre": "ChuspaOlimpiada",
+          "url": "https://github.com/sis-inf/ChuspaOlimpiada",
+          "lenguaje": null,
+          "estrellas": 0,
+          "forks": 24
+        }
+      ]
+    }
+  ]
+}

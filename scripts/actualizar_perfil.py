@@ -61,13 +61,13 @@ def obtener_datos(cliente, config):
     try:
         por_repo = obtener_lenguajes(cliente, usuario, nombres)
         lista_porcentajes = porcentajes(sumar_lenguajes(por_repo))
-    except Exception as error:
+    except RuntimeError as error:
         logging.warning("No se pudieron obtener los lenguajes: %s", error)
         lista_porcentajes = None
 
     try:
         datos_issues = obtener_primeras_issues(cliente, usuario)
-    except Exception as error:
+    except RuntimeError as error:
         logging.warning("No se pudieron obtener las primeras issues: %s", error)
         datos_issues = None
 

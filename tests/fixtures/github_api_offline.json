@@ -1,0 +1,434 @@
+{
+  "_meta": {
+    "descripcion": "Datos sintéticos offline; no representan estadísticas ni personas reales.",
+    "uso": "rest contiene cuerpos REST por ruta; graphql contiene data por repositorio y consulta prs/commits.",
+    "paginacion": "Una página por respuesta; no se requieren tokens ni acceso a red."
+  },
+  "config": {
+    "usuario": "sis-inf",
+    "repos_excluidos": [
+      "proyecto-base",
+      "sis-inf"
+    ],
+    "topic_exclusion": "no-perfil",
+    "cuentas_excluidas": [
+      "sis-inf"
+    ],
+    "top_colaboradores": 20,
+    "max_primeras_issues": 5,
+    "readmes": {
+      "README.md": "es",
+      "README.en.md": "en"
+    }
+  },
+  "rest": {
+    "/users/sis-inf/repos": [
+      {
+        "name": "ChuspaCalc",
+        "full_name": "sis-inf/ChuspaCalc",
+        "private": false,
+        "fork": false,
+        "archived": false,
+        "topics": [],
+        "pushed_at": "2026-01-02T12:00:00Z",
+        "stargazers_count": 4,
+        "forks_count": 2,
+        "language": "Python",
+        "default_branch": "main",
+        "html_url": "https://github.com/sis-inf/ChuspaCalc",
+        "description": "Repositorio sintético de prueba"
+      },
+      {
+        "name": "ChuspaNumeric",
+        "full_name": "sis-inf/ChuspaNumeric",
+        "private": false,
+        "fork": false,
+        "archived": false,
+        "topics": [],
+        "pushed_at": "2026-01-03T12:00:00Z",
+        "stargazers_count": 2,
+        "forks_count": 1,
+        "language": "JavaScript",
+        "default_branch": "main",
+        "html_url": "https://github.com/sis-inf/ChuspaNumeric",
+        "description": "Repositorio sintético de prueba"
+      },
+      {
+        "name": "SinLenguaje",
+        "full_name": "sis-inf/SinLenguaje",
+        "private": false,
+        "fork": false,
+        "archived": false,
+        "topics": [],
+        "pushed_at": "2026-01-01T12:00:00Z",
+        "stargazers_count": 0,
+        "forks_count": 0,
+        "language": null,
+        "default_branch": "main",
+        "html_url": "https://github.com/sis-inf/SinLenguaje",
+        "description": "Repositorio sintético de prueba"
+      },
+      {
+        "name": "ForkEjemplo",
+        "full_name": "sis-inf/ForkEjemplo",
+        "private": false,
+        "fork": true,
+        "archived": false,
+        "topics": [],
+        "pushed_at": "2026-01-04T12:00:00Z",
+        "stargazers_count": 0,
+        "forks_count": 0,
+        "language": null,
+        "default_branch": "main",
+        "html_url": "https://github.com/sis-inf/ForkEjemplo",
+        "description": "Repositorio sintético de prueba"
+      },
+      {
+        "name": "Archivado",
+        "full_name": "sis-inf/Archivado",
+        "private": false,
+        "fork": false,
+        "archived": true,
+        "topics": [],
+        "pushed_at": "2026-01-04T12:00:00Z",
+        "stargazers_count": 0,
+        "forks_count": 0,
+        "language": null,
+        "default_branch": "main",
+        "html_url": "https://github.com/sis-inf/Archivado",
+        "description": "Repositorio sintético de prueba"
+      },
+      {
+        "name": "proyecto-base",
+        "full_name": "sis-inf/proyecto-base",
+        "private": false,
+        "fork": false,
+        "archived": false,
+        "topics": [],
+        "pushed_at": "2026-01-04T12:00:00Z",
+        "stargazers_count": 0,
+        "forks_count": 0,
+        "language": null,
+        "default_branch": "main",
+        "html_url": "https://github.com/sis-inf/proyecto-base",
+        "description": "Repositorio sintético de prueba"
+      },
+      {
+        "name": "Oculto",
+        "full_name": "sis-inf/Oculto",
+        "private": false,
+        "fork": false,
+        "archived": false,
+        "topics": [
+          "no-perfil"
+        ],
+        "pushed_at": "2026-01-04T12:00:00Z",
+        "stargazers_count": 0,
+        "forks_count": 0,
+        "language": null,
+        "default_branch": "main",
+        "html_url": "https://github.com/sis-inf/Oculto",
+        "description": "Repositorio sintético de prueba"
+      }
+    ],
+    "/repos/sis-inf/ChuspaCalc/languages": {
+      "Python": 300,
+      "Shell": 2
+    },
+    "/repos/sis-inf/ChuspaNumeric/languages": {
+      "JavaScript": 200
+    },
+    "/repos/sis-inf/SinLenguaje/languages": {},
+    "/search/issues": {
+      "total_count": 2,
+      "items": [
+        {
+          "number": 101,
+          "title": "Documentar una herramienta",
+          "state": "open",
+          "html_url": "https://github.com/sis-inf/ChuspaCalc/issues/101",
+          "repository_url": "https://api.github.com/repos/sis-inf/ChuspaCalc",
+          "labels": [
+            {
+              "name": "good first issue"
+            }
+          ]
+        },
+        {
+          "number": 102,
+          "title": "Añadir un ejemplo de interpolación",
+          "state": "open",
+          "html_url": "https://github.com/sis-inf/ChuspaNumeric/issues/102",
+          "repository_url": "https://api.github.com/repos/sis-inf/ChuspaNumeric",
+          "labels": [
+            {
+              "name": "good first issue"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "graphql": {
+    "sis-inf/ChuspaCalc": {
+      "prs": {
+        "repository": {
+          "pullRequests": {
+            "nodes": [
+              {
+                "author": {
+                  "login": "ana"
+                }
+              },
+              {
+                "author": {
+                  "login": "ana"
+                }
+              },
+              {
+                "author": {
+                  "login": "bruno"
+                }
+              },
+              {
+                "author": {
+                  "login": "dependabot[bot]"
+                }
+              },
+              {
+                "author": {
+                  "login": "sis-inf"
+                }
+              },
+              {
+                "author": null
+              }
+            ],
+            "pageInfo": {
+              "hasNextPage": false,
+              "endCursor": null
+            }
+          }
+        }
+      },
+      "commits": {
+        "repository": {
+          "defaultBranchRef": {
+            "target": {
+              "history": {
+                "nodes": [
+                  {
+                    "oid": "1111111111111111111111111111111111111111",
+                    "parents": {
+                      "totalCount": 1
+                    },
+                    "author": {
+                      "user": {
+                        "login": "ana"
+                      }
+                    },
+                    "associatedPullRequests": {
+                      "totalCount": 0
+                    }
+                  },
+                  {
+                    "oid": "2222222222222222222222222222222222222222",
+                    "parents": {
+                      "totalCount": 1
+                    },
+                    "author": {
+                      "user": {
+                        "login": "bruno"
+                      }
+                    },
+                    "associatedPullRequests": {
+                      "totalCount": 0
+                    }
+                  },
+                  {
+                    "oid": "3333333333333333333333333333333333333333",
+                    "parents": {
+                      "totalCount": 1
+                    },
+                    "author": {
+                      "user": {
+                        "login": "ana"
+                      }
+                    },
+                    "associatedPullRequests": {
+                      "totalCount": 1
+                    }
+                  },
+                  {
+                    "oid": "4444444444444444444444444444444444444444",
+                    "parents": {
+                      "totalCount": 2
+                    },
+                    "author": {
+                      "user": {
+                        "login": "ana"
+                      }
+                    },
+                    "associatedPullRequests": {
+                      "totalCount": 0
+                    }
+                  },
+                  {
+                    "oid": "5555555555555555555555555555555555555555",
+                    "parents": {
+                      "totalCount": 1
+                    },
+                    "author": {
+                      "user": null
+                    },
+                    "associatedPullRequests": {
+                      "totalCount": 0
+                    }
+                  },
+                  {
+                    "oid": "6666666666666666666666666666666666666666",
+                    "parents": {
+                      "totalCount": 1
+                    },
+                    "author": {
+                      "user": {
+                        "login": "github-actions[bot]"
+                      }
+                    },
+                    "associatedPullRequests": {
+                      "totalCount": 0
+                    }
+                  }
+                ],
+                "pageInfo": {
+                  "hasNextPage": false,
+                  "endCursor": null
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "sis-inf/ChuspaNumeric": {
+      "prs": {
+        "repository": {
+          "pullRequests": {
+            "nodes": [
+              {
+                "author": {
+                  "login": "bruno"
+                }
+              }
+            ],
+            "pageInfo": {
+              "hasNextPage": false,
+              "endCursor": null
+            }
+          }
+        }
+      },
+      "commits": {
+        "repository": {
+          "defaultBranchRef": {
+            "target": {
+              "history": {
+                "nodes": [
+                  {
+                    "oid": "7777777777777777777777777777777777777777",
+                    "parents": {
+                      "totalCount": 1
+                    },
+                    "author": {
+                      "user": {
+                        "login": "ana"
+                      }
+                    },
+                    "associatedPullRequests": {
+                      "totalCount": 0
+                    }
+                  }
+                ],
+                "pageInfo": {
+                  "hasNextPage": false,
+                  "endCursor": null
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "sis-inf/SinLenguaje": {
+      "prs": {
+        "repository": {
+          "pullRequests": {
+            "nodes": [],
+            "pageInfo": {
+              "hasNextPage": false,
+              "endCursor": null
+            }
+          }
+        }
+      },
+      "commits": {
+        "repository": {
+          "defaultBranchRef": {
+            "target": {
+              "history": {
+                "nodes": [],
+                "pageInfo": {
+                  "hasNextPage": false,
+                  "endCursor": null
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "esperado": {
+    "repos": [
+      "sis-inf/ChuspaNumeric",
+      "sis-inf/ChuspaCalc",
+      "sis-inf/SinLenguaje"
+    ],
+    "aportes": [
+      {
+        "login": "ana",
+        "prs": 2,
+        "commits": 2,
+        "aportes": 4
+      },
+      {
+        "login": "bruno",
+        "prs": 2,
+        "commits": 1,
+        "aportes": 3
+      }
+    ],
+    "cifras": {
+      "proyectos": 3,
+      "estrellas": 6,
+      "forks": 3,
+      "colaboradores": 2,
+      "aportes": 7
+    },
+    "porcentajes": [
+      [
+        "Python",
+        59.8
+      ],
+      [
+        "JavaScript",
+        39.8
+      ],
+      [
+        "Otros",
+        0.4
+      ]
+    ],
+    "primeras_issues_total": 2
+  }
+}

@@ -23,13 +23,11 @@ Nuestra comunidad en cifras: el software libre que construimos juntos, docentes 
 <!-- seccion:carrera -->
 ## 🎓 Sobre la carrera
 
-La Carrera de Ingeniería de Sistemas e Informática de la Facultad Nacional de Ingeniería de la Universidad Técnica de Oruro comenzó a funcionar en 1984, impulsada por profesionales vinculados a las ciencias de la computación.
+La Carrera comenzó a funcionar en 1984, impulsada por profesionales vinculados a las ciencias de la computación. Las actividades académicas iniciaron como Carrera de Informática mediante Resolución del Honorable Consejo Universitario N.º 108/84, de 24 de julio de 1984, con un plan de estudios orientado inicialmente a Ingeniería Informática.
 
-Sus actividades académicas se iniciaron como Carrera de Informática mediante la Resolución del Honorable Consejo Universitario 108/84, del 24 de julio de 1984.
+En 1987, la orientación se reestructuró hacia Ingeniería de Sistemas, en respuesta a las necesidades de la región. Este proceso se consolidó el 16 de junio de 1988 mediante Resolución del Honorable Consejo Universitario N.º 043/88, que creó formalmente la Carrera de Ingeniería de Sistemas.
 
-En 1987, su orientación fue reestructurada hacia Ingeniería de Sistemas debido a las necesidades del medio. La Carrera de Ingeniería de Sistemas fue creada formalmente el 16 de junio de 1988 mediante la Resolución 043/88.
-
-Posteriormente, el 1 de septiembre de 1997, se consolidó nuevamente la Carrera de Ingeniería Informática mediante la Resolución 059/97.
+Posteriormente, el 1 de septiembre de 1997, mediante Resolución del Honorable Consejo Universitario N.º 059/97, se consolidó nuevamente la Carrera de Ingeniería Informática.
 
 *Fuente:* [Investigación sobre la carrera](https://github.com/sis-inf/sis-inf/blob/dev/docs/investigacion-carrera.md)
 <!-- /seccion:carrera -->
