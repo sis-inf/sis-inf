@@ -1,5 +1,7 @@
 # Changelog
 
+<!-- markdownlint-disable MD024 -- Keep a Changelog repite encabezados como Added en cada versión. -->
+
 Todos los cambios importantes de este proyecto se documentan en este archivo.
 
 El formato sigue [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/) y el versionado semántico.
