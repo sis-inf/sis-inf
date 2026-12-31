@@ -39,7 +39,7 @@ La ausencia de evidencia visible no significa necesariamente que la organizació
 
 ### 3.1. Massachusetts Institute of Technology (MIT)
 
-**Perfil:** https://github.com/mit
+**Perfil:** [https://github.com/mit](https://github.com/mit)
 
 El perfil identifica a Massachusetts Institute of Technology y proporciona ubicación e información de contacto. También incluye una indicación para que estudiantes, exalumnos y personal soliciten acceso a la organización mediante sus identificadores institucionales.
 
@@ -60,7 +60,7 @@ En la página revisada se observa un repositorio público destacado: `police-log
 
 ### 3.2. Harvard University
 
-**Perfil:** https://github.com/harvard
+**Perfil:** [https://github.com/harvard](https://github.com/harvard)
 
 Harvard identifica claramente su institución y enlaza su sitio web. Entre sus repositorios destacados se encuentra `harvard.github.io`, asociado a la iniciativa **Open Source at Harvard**.
 
@@ -86,7 +86,7 @@ El sitio de Open Source at Harvard explica que recopila proyectos de software li
 
 ### 3.3. Stanford University
 
-**Perfil:** https://github.com/Stanford
+**Perfil:** [https://github.com/Stanford](https://github.com/Stanford)
 
 El perfil se identifica como Stanford University y presenta repositorios públicos con nombres y descripciones. Entre los proyectos visibles se encuentran herramientas relacionadas con autenticación, administración de servicios y mejoras de plataformas institucionales.
 
@@ -107,7 +107,7 @@ La página consultada muestra un catálogo de repositorios y permite explorarlos
 
 ### 3.4. Department of Engineering, University of Cambridge
 
-**Perfil:** https://github.com/CambridgeEngineering
+**Perfil:** [https://github.com/CambridgeEngineering](https://github.com/CambridgeEngineering)
 
 El perfil identifica al Departamento de Ingeniería de la Universidad de Cambridge, incluye ubicación y sitio institucional, y presenta repositorios relacionados con actividades académicas y recursos de programación.
 
